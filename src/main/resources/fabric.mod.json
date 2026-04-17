@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "skillcraftfarming",
+  "version": "${version}",
+  "name": "SkillcraftFarming",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/skillcraftfarming/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.nattwenty.skillcraftfarming.client.SkillcraftfarmingDataGenerator"
+    ],
+    "client": [
+      "org.nattwenty.skillcraftfarming.client.SkillcraftfarmingClient"
+    ],
+    "main": [
+      "org.nattwenty.skillcraftfarming.Skillcraftfarming"
+    ]
+  },
+  "mixins": [
+    "skillcraftfarming.mixins.json",
+    {
+      "config": "skillcraftfarming.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
