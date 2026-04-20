@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "skillcraftfarming",
+  "custom": {
+    "cardinal-components": [
+      "skillcraftfarming:last-updated"
+    ]
+  },
   "version": "${version}",
   "name": "SkillcraftFarming",
   "description": "",

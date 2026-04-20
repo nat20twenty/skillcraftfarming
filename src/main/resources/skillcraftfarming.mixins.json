@@ -4,6 +4,9 @@
   "package": "org.nattwenty.skillcraftfarming.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "CropBlockMixin",
+    "FarmBlockMixin",
+    "ChunkMapAccessor"
   ],
   "injectors": {
     "defaultRequire": 1
